@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Entrevista Elite | Trader Okamoto</title>
+    
+    <!-- Tipografia Live V6.0 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* =========================================
+           TOKENS VISUAIS LIVE V6.0
+           ========================================= */
+        :root {
+            --live-deep: #06192a;
+            --live-glass: rgba(10, 36, 61, 0.75);
+            --live-glass-hover: rgba(15, 45, 75, 0.90);
+            --glass-blur: blur(16px) saturate(180%);
+            --live-accent: #00e800;
+            --live-accent-dim: rgba(0, 232, 0, 0.15);
+            --live-danger: #ff3b3b;
+            --live-warning: #f59e0b;
+            --kinetic-gradient: linear-gradient(90deg, #ffffff 0%, #a0a0a0 50%, #00e800 100%);
+            --border-subtle: rgba(255, 255, 255, 0.08);
+            --ease-fluid: cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--live-deep);
+            background-image: url('https://www.transparenttextures.com/patterns/cubes.png');
+            color: #f1f5f9;
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container { max-width: 950px; margin: 0 auto; }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        .logo-box {
+            display: inline-block;
+            background: rgba(255,255,255,0.05);
+            padding: 15px;
+            border-radius: 24px;
+            border: 1px solid var(--border-subtle);
+            margin-bottom: 20px;
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            background: var(--kinetic-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 5px;
+            letter-spacing: -1px;
+        }
+        .subtitle { font-family: 'Merriweather', serif; color: #94a3b8; font-style: italic; }
+
+        /* BLOCOS DE ENTREVISTA (GLASS PANELS) */
+        .stage-card {
+            background: var(--live-glass);
+            backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 0;
+            margin-bottom: 40px;
+            overflow: hidden;
+            transition: all 0.3s var(--ease-fluid);
+        }
+
+        .stage-header {
+            padding: 20px 30px;
+            background: rgba(0,0,0,0.2);
+            border-bottom: 1px solid var(--border-subtle);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .stage-title { font-size: 1.1rem; font-weight: 700; color: #fff; text-transform: uppercase; letter-spacing: 1px; }
+        .stage-icon { color: var(--live-accent); }
+
+        .stage-body { padding: 30px; }
+
+        /* PERGUNTAS E RUBRICAS */
+        .question-box {
+            margin-bottom: 30px;
+            position: relative;
+            padding-left: 20px;
+            border-left: 3px solid var(--live-accent);
+        }
+        
+        .main-question {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 10px;
+            font-family: 'Merriweather', serif;
+        }
+
+        .intent-tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        /* RÉGUA DE AVALIAÇÃO (SCORECARD) */
+        .rubric-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 15px;
+            background: rgba(0,0,0,0.2);
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .rubric-item { font-size: 0.85rem; line-height: 1.5; }
+        .rubric-title { font-weight: 700; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+        
+        .red-flag { color: var(--live-danger); }
+        .green-flag { color: var(--live-accent); }
+
+        .rubric-desc { color: #cbd5e1; }
+
+        /* DICAS DE CANDIDATOS ESPECÍFICOS */
+        .candidate-tip {
+            margin-top: 15px;
+            padding: 10px 15px;
+            background: rgba(245, 158, 11, 0.1);
+            border: 1px solid rgba(245, 158, 11, 0.3);
+            border-radius: 6px;
+            font-size: 0.85rem;
+            color: #fbbf24;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        /* RODAPÉ */
+        .footer-note {
+            text-align: center;
+            font-size: 0.8rem;
+            color: #64748b;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-subtle);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <div class="logo-box">
+                <img src="https://raw.githubusercontent.com/Clebito2/ConsultoriaLive/main/Logo%20live%20oficial-21.png" alt="Live Consultoria" width="100">
+            </div>
+            <h1>Protocolo de Entrevista V6.0</h1>
+            <p class="subtitle">Manual Unificado para Seleção de Traders & Hunters</p>
+        </header>
+
+        <!-- INTRODUÇÃO -->
+        <div style="margin-bottom: 40px; background: rgba(0, 232, 0, 0.05); padding: 20px; border-radius: 12px; border: 1px solid var(--live-accent-dim);">
+            <h3 style="color: var(--live-accent); font-size: 1rem; margin-bottom: 10px;">🎯 Objetivo da Arguição</h3>
+            <p style="font-size: 0.9rem; color: #e2e8f0;">
+                Este roteiro foi desenhado para identificar perfis de <strong>Alta Performance Comercial (Hunter/Trader)</strong>. O objetivo não é ser simpático, mas sim testar a resiliência, a ambição financeira e a capacidade técnica de contornar objeções.
+                <br><strong>Regra de Ouro:</strong> Deixe o silêncio constrangedor acontecer. Veja como o candidato reage sob pressão.
+            </p>
+        </div>
+
+        <!-- BLOCO 1: QUEBRA-GELO ESTRATÉGICO -->
+        <div class="stage-card">
+            <div class="stage-header">
+                <span class="stage-title">1. Diagnóstico de Trajetória (O Pitch)</span>
+                <i data-lucide="mic" class="stage-icon"></i>
+            </div>
+            <div class="stage-body">
+                
+                <div class="question-box">
+                    <span class="intent-tag">Investigação: Comunicação & Foco em Resultados</span>
+                    <p class="main-question">"Me conte sua trajetória profissional, focando apenas nos resultados que você entregou e por que você saiu de cada empresa. Você tem 3 minutos."</p>
+                    
+                    <div class="rubric-grid">
+                        <div class="rubric-item">
+                            <div class="rubric-title red-flag"><i data-lucide="x-circle" size="14"></i> Resposta Fraca</div>
+                            <div class="rubric-desc">Conta a história da vida pessoal, se perde nos detalhes, fala mal das empresas anteriores ou foca apenas em "o que aprendeu".</div>
+                        </div>
+                        <div class="rubric-item">
+                            <div class="rubric-title green-flag"><i data-lucide="check-circle" size="14"></i> Resposta Elite</div>
+                            <div class="rubric-desc">Estruturada cronologicamente. Cita números ("Aumentei a venda em X%"). Justifica saídas com busca de crescimento ($$).</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- BLOCO 2: AVALIAÇÃO COMPORTAMENTAL (HUNTER) -->
+        <div class="stage-card">
+            <div class="stage-header">
+                <span class="stage-title">2. DNA de Vendas (Ambição & Resiliência)</span>
+                <i data-lucide="trending-up" class="stage-icon"></i>
+            </div>
+            <div class="stage-body">
+                
+                <!-- Pergunta da Ambição -->
+                <div class="question-box">
+                    <span class="intent-tag">Investigação: Motivação Financeira</span>
+                    <p class="main-question">"Nosso modelo é: Fixo baixo e Variável agressivo sem teto. Qual foi o maior contracheque/comissão que você já tirou na vida? E quanto você quer estar tirando daqui a 6 meses?"</p>
+                    
+                    <div class="rubric-grid">
+                        <div class="rubric-item">
+                            <div class="rubric-title red-flag"><i data-lucide="thumbs-down" size="14"></i> Sinal de Alerta</div>
+                            <div class="rubric-desc">Gagueja ao falar de dinheiro. Diz que "dinheiro não é tudo". Prefere segurança/fixo alto.</div>
+                        </div>
+                        <div class="rubric-item">
+                            <div class="rubric-title green-flag"><i data-lucide="thumbs-up" size="14"></i> Sinal Verde</div>
+                            <div class="rubric-desc">Fala o valor sem vergonha. Mostra indignação positiva com o teto anterior. Tem meta financeira clara (ex: "Quero comprar uma casa").</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Adaptação para Candidatos -->
+                    <div class="candidate-tip">
+                        <i data-lucide="alert-triangle" size="16"></i>
+                        <strong>Para Crisley:</strong> Valide se ele tem reserva para os primeiros meses de "vacas magras".
+                        <br><strong>Para Paula:</strong> Valide se ela troca a estabilidade de "Compras" pelo risco de "Vendas".
+                    </div>
+                </div>
+
+                <!-- Pergunta da Resiliência -->
+                <div class="question-box" style="margin-top: 30px;">
+                    <span class="intent-tag">Investigação: Tolerância à Frustração</span>
+                    <p class="main-question">"Me conte sobre uma negociação que você tinha certeza que ia fechar, mas perdeu na última hora. O que aconteceu e o que você fez no dia seguinte?"</p>
+                    
+                    <div class="rubric-grid">
+                        <div class="rubric-item">
+                            <div class="rubric-title red-flag"><i data-lucide="x-circle" size="14"></i> Culpa Externa</div>
+                            <div class="rubric-desc">"O cliente era ruim", "O mercado estava difícil", "O preço não ajudou". Desanima ao lembrar.</div>
+                        </div>
+                        <div class="rubric-item">
+                            <div class="rubric-title green-flag"><i data-lucide="check-circle" size="14"></i> Locus Interno</div>
+                            <div class="rubric-desc">Analisa onde errou no processo. Diz que ligou para outros 10 clientes para recuperar o prejuízo no dia seguinte.</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- BLOCO 3: SIMULAÇÃO TÉCNICA (ROLE PLAY) -->
+        <div class="stage-card">
+            <div class="stage-header">
+                <span class="stage-title">3. O Tubarão no Tanque (Role Play)</span>
+                <i data-lucide="swords" class="stage-icon"></i>
+            </div>
+            <div class="stage-body">
+                
+                <div class="question-box">
+                    <span class="intent-tag">Cenário: Prospecção B2B</span>
+                    <p class="main-question">
+                        "Vamos simular. Eu sou Diretor de Compras de uma grande Fábrica de Ração. Você conseguiu meu telefone. Me ligue agora e tente agendar uma reunião, sabendo que eu já sou atendido pela Cargill há 10 anos."
+                    </p>
+                    
+                    <div style="background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; margin-bottom: 15px;">
+                        <em style="color: #94a3b8; font-size: 0.9rem;">Intercale objeções como:</em>
+                        <ul style="margin-left: 20px; color: #cbd5e1; font-size: 0.9rem; margin-top: 5px;">
+                            <li>"Não tenho interesse, estou satisfeito."</li>
+                            <li>"Manda uma apresentação por e-mail."</li>
+                            <li>"Qual é o seu preço? Se não for menor, nem precisa vir."</li>
+                        </ul>
+                    </div>
+
+                    <div class="rubric-grid">
+                        <div class="rubric-item">
+                            <div class="rubric-title red-flag"><i data-lucide="x-circle" size="14"></i> Reprovado</div>
+                            <div class="rubric-desc">Aceita o "não" rápido. Gagueja. Foca apenas em preço baixo. Pede desculpas por incomodar.</div>
+                        </div>
+                        <div class="rubric-item">
+                            <div class="rubric-title green-flag"><i data-lucide="check-circle" size="14"></i> Aprovado</div>
+                            <div class="rubric-desc">Não vende o produto, vende a reunião. Usa gatilhos ("Tenho uma oportunidade de margem..."). Contorna a objeção de preço com valor/serviço.</div>
+                        </div>
+                    </div>
+
+                    <div class="candidate-tip">
+                        <i data-lucide="lightbulb" size="16"></i>
+                        <strong>Para Crisley:</strong> Espere uso de termos técnicos (Basis, Spread, Hedge) para gerar autoridade.
+                        <br><strong>Para Paulo:</strong> Veja se ele trava completamente (Sinal de que é perfil Pesquisador, não Vendedor).
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- BLOCO 4: FECHAMENTO & PRÓXIMOS PASSOS -->
+        <div class="stage-card">
+            <div class="stage-header">
+                <span class="stage-title">4. Alinhamento Final</span>
+                <i data-lucide="flag" class="stage-icon"></i>
+            </div>
+            <div class="stage-body">
+                <div class="question-box" style="border-left-color: var(--live-warning);">
+                    <span class="intent-tag">Transparência Radical</span>
+                    <p class="main-question">"Você tem alguma dúvida sobre a agressividade da meta ou o modelo de comissão? Se formos avançar, a pressão começa no dia 1. Você está pronto para isso?"</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-note">
+            Live Consultoria • Sistema de Inteligência em Recrutamento e Seleção
+        </div>
+
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
